@@ -32,6 +32,6 @@ La preparación de archivos no ejecuta migraciones ni modifica bases existentes.
 
 ## Acceso SSH desde esta computadora
 
-Ejecuta `pwsh -File Unidad01/Habilitar-AccesoVPS.ps1` desde la raíz del proyecto. SSH solicita la contraseña en tu terminal y agrega la llave pública exclusiva del laboratorio. La llave privada permanece en `privado/ssh/`, fuera de GitHub, y no se transfiere al VPS.
+Ejecuta `powershell -NoProfile -File Unidad01/Habilitar-AccesoVPS.ps1` desde la raíz del proyecto. SSH solicita la contraseña en tu terminal y agrega la llave pública exclusiva del laboratorio. La llave privada permanece en `privado/ssh/`, fuera de GitHub, y no se transfiere al VPS.
 
 El directorio de instalación previsto es `/home/bryan/universidad/bdn240078`. No se deben reutilizar volúmenes existentes sin revisar primero su contenido.
