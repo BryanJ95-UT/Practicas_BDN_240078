@@ -1,37 +1,42 @@
-<img src=".github/assets/bdn-portada.svg" alt="Bryan Javier Gonzalez Paredes · Data Lab · 240078" width="1440">
+<p align="center">
+  <img src=".github/assets/bdn-portada.svg" alt="Bases de Datos en la Nube · Bryan Javier Gonzalez Paredes · 240078 · Grupo 7A" width="1200">
+</p>
 
-# Data Lab · Bases de Datos en la Nube
+<p align="center">
+  <a href="https://bryanj95-ut.github.io/Practicas_BDN_240078/"><strong>Abrir el atlas MySQL</strong></a>
+  · <a href="https://bryanj95-ut.github.io/Practicas_BDN_240078/CongresoNEXT26/">Bitácora Congreso NEXT 2026</a>
+  · <a href="Practica04/README.md#resultados-verificados">Ver resultados de compra</a>
+  · <a href="Unidad01/README.md">Consultar infraestructura</a>
+</p>
 
-**Bryan Javier Gonzalez Paredes** · Matrícula **240078** · Grupo **7A**
+## Ruta de revisión
 
-Mi laboratorio de bases relacionales: servicios en la nube, diseño de datos y operaciones de comercio con auditoría.
+1. **Conecta** al entorno con las cuentas y roles de la [Práctica 02](Practica02/readme.md).
+2. **Explora** las entidades y relaciones de la [Práctica 03](Practica03/README.md).
+3. **Comprueba** los cinco pedidos y su trazabilidad en la [Práctica 04](Practica04/README.md).
 
-[Abrir el laboratorio](https://bryanj95-ut.github.io/Practicas_BDN_240078/) · [Cuaderno NEXT 2026](https://bryanj95-ut.github.io/Practicas_BDN_240078/CongresoNEXT26/) · [Configuración del VPS](Unidad01/README.md)
+## Prácticas y entregables
 
-## Recorrido del proyecto
+| Práctica | Trabajo realizado | Evidencia para revisar |
+|:---|:---|:---|
+| [**02 · Conexiones remotas**](Practica02/readme.md) | Configuración de cuentas, roles y privilegios en SQL. | [Matriz de accesos](Practica02/readme.md#usuarios-remotos-y-roles) · [Consultas SQL](Practica02/queries/consultas_verificacion.sql) |
+| [**03 · Manipulación de datos**](Practica03/README.md) | Esquema MySQL para comercio, carga de perfiles y auditoría de inventario. | [Modelo EER](https://bryanj95-ut.github.io/Practicas_BDN_240078/mere.html) · [Verificación de lotes](Practica03/queries/verify_user_batches.sql) |
+| [**04 · Simulación de compras**](Practica04/README.md) | Cinco escenarios con pagos, envíos, cancelaciones y devoluciones. | [Resultados por pedido](Practica04/README.md#resultados-verificados) · [Consultas de auditoría](Practica04/queries/verify_cases.sql) |
 
-| Área | Contenido | Acceso |
-|---|---|---|
-| Infraestructura | PostgreSQL, MySQL y paneles de administración | [Unidad 1](Unidad01/README.md) |
-| Accesos | Cuentas del equipo, roles y privilegios | [Práctica 02](Practica02/readme.md) |
-| Esquema | Diccionario, relaciones y carga por lotes | [Práctica 03](Practica03/README.md) |
-| Operaciones | Cinco escenarios de compra y consultas de validación | [Práctica 04](Practica04/README.md) |
-| Congreso | Agenda y apuntes personales | [NEXT 2026](CongresoNEXT26/index.html) |
+## Explora el modelo de datos
 
-## Entorno personal
+> El atlas documenta **25 tablas, 223 columnas y 39 claves foráneas** de `db_test`. Busca una columna, abre su dominio en el modelo relacional y consulta los escenarios de compra que usan el esquema.
 
-El proyecto Docker se identifica como `bryan240078`. El directorio de despliegue previsto es `/home/bryan/universidad/bdn240078`.
+| [Diccionario interactivo](https://bryanj95-ut.github.io/Practicas_BDN_240078/diccionario.html) | [Modelos por dominio](https://bryanj95-ut.github.io/Practicas_BDN_240078/#modelos) | [Casos de prueba](https://bryanj95-ut.github.io/Practicas_BDN_240078/#casos) |
+|:---|:---|:---|
+| Tipos, nulabilidad y claves | Identidad, catálogo, compra, pagos, entrega y posventa | Pedidos y resultados documentados |
 
-Las claves se generan localmente con [Preparar-Entorno.ps1](Unidad01/Preparar-Entorno.ps1). Los archivos `.env` y `privado/` están excluidos de Git. El laboratorio está instalado en el VPS y cuenta con [verificaciones reales](Unidad01/evidencias/verificacion_vps.txt): 25 tablas, 223 columnas, 72 triggers, 5,000 productos sintéticos, 7,500 cuentas de prueba y cinco escenarios ejecutados.
+## Entorno del laboratorio
 
-## Equipo de prácticas
+La [Unidad 1](Unidad01/README.md) reúne Docker Compose, la configuración inicial de MySQL y PostgreSQL, el informe de instalación y las evidencias de las conexiones.
 
-- Bryan Javier Gonzalez Paredes · 240078
-- Emigdio Yait Aguirre Martines
-- Alan Cruz Baltazar
-- Ángel Nazul Gutiérrez Cruz
-- Luis David Cruz Flores
+---
 
-**Docente:** Marco A. Ramírez Hernández.
+**Ingeniería en Tecnologías de la Información e Innovación Digital**
 
-Ingeniería en Tecnologías de la Información e Innovación Digital · Universidad Tecnológica de Xicotepec de Juárez.
+Optativa I · Septiembre–diciembre de 2026 · Docente M.T.I. Marco A. Ramírez Hernández
