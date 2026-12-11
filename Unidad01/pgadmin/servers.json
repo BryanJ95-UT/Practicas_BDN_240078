@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Bryan 240078 - PostgreSQL",
+      "Group": "BDN - Universidad",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "db_test",
+      "Username": "bryan240078_admin",
+      "SSLMode": "prefer"
+    }
+  }
+}

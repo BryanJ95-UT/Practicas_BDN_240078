@@ -1,0 +1,102 @@
+VERIFICACION DEL VPS DE BRYAN
+UTC: 2026-12-11T03:48:42.191816+00:00
+Proyecto: bryan240078
+Directorio: /home/bryan/universidad/bdn240078
+
+version_mysql
+8.4.13
+tablas
+25
+triggers
+72
+productos
+5012
+cuentas
+7507
+perfiles
+7501
+
+LOTES
+lote	cuentas	perfiles	cuentas_activas	estados_distintos	perfiles_activos	perfiles_inactivos	edad_minima	edad_maxima	paises	generos
+p03-test1	500	500	500	0	500	0	18	80	US	M
+p03-test2	2000	2000	2000	0	2000	0	19	35	AR,CA,CO,MX,US	F,M
+p03-test3	5000	5000	4033	0	4033	967	18	80	AR,CA,CO,MX,US	F,M
+db_user	altas_de_personas
+root@localhost	7500
+AppWeb@localhost	1
+
+AUDITORIA
+triggers_en_db_test
+72
+TABLE_NAME	triggers	after_insert	after_update	after_delete
+tb_buyer_orders	3	1	1	1
+tb_cancellations	3	1	1	1
+tb_carts	3	1	1	1
+tb_logs	0	0	0	0
+tb_payment_methods	3	1	1	1
+tb_payment_transactions	3	1	1	1
+tb_payments	3	1	1	1
+tb_people	3	1	1	1
+tb_products	3	1	1	1
+tb_refunds	3	1	1	1
+tb_returns	3	1	1	1
+tb_shipments	3	1	1	1
+tb_user_addresses	3	1	1	1
+tb_users	3	1	1	1
+tbc_categories	3	1	1	1
+tbc_payment_methods_types	3	1	1	1
+tbd_address_components	3	1	1	1
+tbd_cancellation_items	3	1	1	1
+tbd_carts_items	3	1	1	1
+tbd_order_items	3	1	1	1
+tbd_products_categories	3	1	1	1
+tbd_products_users_providers	3	1	1	1
+tbd_return_items	3	1	1	1
+tbd_user_payment_methods	3	1	1	1
+tbd_users_wishlist_products	3	1	1	1
+
+COMPRAS
+ID	subtotal	fulfillment_status
+1	20290.14	Delivered
+2	35445.63	Delivered
+3	409.00	Delivered
+4	2884.62	Delivered
+5	1151.90	Canceled
+
+CASO 1
+USER()	CURRENT_ROLE()
+AppWeb@localhost	`user_not_registered`@`%`
+USER()	CURRENT_ROLE()
+AppWeb@localhost	`buyer`@`%`
+buyer_id	cart_id	order_id	payment_id	total_paid
+7507	1	1	1	20290.14
+
+CASO 2
+USER()	CURRENT_ROLE()
+AppWeb@localhost	`buyer`@`%`
+buyer_id	order_id	return_id	order_total
+507	2	1	35445.63
+
+CASO 3
+order_id	category_id	original_total	refunded	adjusted_total
+3	1	1116.00	707.00	409.00
+
+CASO 4
+order_id	provider_id	paid_total
+4	1	2884.62
+
+CASO 5
+order_id	coupon_id	attempted_total
+5	5	1151.90
+
+POSTGRESQL
+                                                      version                                                       
+--------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 18.6 (Debian 18.6-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+ productos 
+-----------
+      5002
+(1 row)
+
