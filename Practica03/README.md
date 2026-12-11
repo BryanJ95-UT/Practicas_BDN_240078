@@ -32,6 +32,7 @@ El procedimiento general de [generación de usuarios](scripts/05_generate_users.
 
 | Etapa | Archivos | Qué revisar |
 |---|---|---|
+| Extensión del esquema inicial | [Columnas base](scripts/00_extend_base.sql) | Campos de catálogo, SKU y estado requeridos por las prácticas. |
 | Perfiles y comercio | [Perfiles](scripts/01_people.sql) y [esquema](scripts/02_commerce_schema.sql) | Tablas, relaciones y estructura base de pedidos y pagos. |
 | Organización de datos | [Categorías](scripts/03_trace_categories.sql), [archivo histórico](scripts/04_archive_legacy_users.sql) y [actividad](scripts/05_account_activity.sql) | Cobertura y trazabilidad de los datos existentes. |
 | Carga por lotes | [Generador](scripts/05_generate_users.sql) y [ejecución de lotes](scripts/06_run_user_batches.sql) | Cuentas creadas, perfiles asociados y actividad registrada. |

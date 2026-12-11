@@ -69,7 +69,7 @@ SELECT setval(pg_get_serial_sequence('public.tb_products','id'),
 DO $$
 BEGIN
   IF (SELECT COUNT(*) FROM public.tb_products
-      WHERE id BETWEEN 8 AND 5007 AND seller_nickname='bryan.javier') <> 5000 THEN
+      WHERE sku LIKE 'B240078-%' AND seller_nickname='bryan.javier') <> 5000 THEN
     RAISE EXCEPTION 'La verificación final no encontró los 5000 productos de Bryan';
   END IF;
 END $$;
@@ -78,7 +78,7 @@ COMMIT;
 
 SELECT COUNT(*) AS productos_bryan_lote
 FROM public.tb_products
-WHERE id BETWEEN 8 AND 5007 AND seller_nickname='bryan.javier';
+WHERE sku LIKE 'B240078-%' AND seller_nickname='bryan.javier';
 SELECT seller_nickname, COUNT(*) AS productos
 FROM public.tb_products
 GROUP BY seller_nickname
