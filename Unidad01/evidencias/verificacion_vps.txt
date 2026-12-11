@@ -90,13 +90,12 @@ order_id	coupon_id	attempted_total
 5	5	1151.90
 
 POSTGRESQL
-                                                      version                                                       
+                                                      version
 --------------------------------------------------------------------------------------------------------------------
  PostgreSQL 18.6 (Debian 18.6-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
 (1 row)
 
- productos 
+ productos
 -----------
       5002
 (1 row)
-

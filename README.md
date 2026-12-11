@@ -22,7 +22,7 @@ Mi laboratorio de bases relacionales: servicios en la nube, diseño de datos y o
 
 El proyecto Docker se identifica como `bryan240078`. El directorio de despliegue previsto es `/home/bryan/universidad/bdn240078`.
 
-Las claves se generan localmente con [Preparar-Entorno.ps1](Unidad01/Preparar-Entorno.ps1). Los archivos `.env` y `privado/` están excluidos de Git. El despliegue y las evidencias de ejecución se registran después de verificar el VPS.
+Las claves se generan localmente con [Preparar-Entorno.ps1](Unidad01/Preparar-Entorno.ps1). Los archivos `.env` y `privado/` están excluidos de Git. El laboratorio está instalado en el VPS y cuenta con [verificaciones reales](Unidad01/evidencias/verificacion_vps.txt): 25 tablas, 223 columnas, 72 triggers, 5,000 productos sintéticos, 7,500 cuentas de prueba y cinco escenarios ejecutados.
 
 ## Equipo de prácticas
 

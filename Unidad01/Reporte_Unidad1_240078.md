@@ -32,6 +32,8 @@ Preparar PostgreSQL y MySQL con Docker Compose, administrar las bases mediante p
 6. Acceder a MySQL desde phpMyAdmin con host `mysql` y la cuenta autorizada.
 7. Ejecutar las consultas de `sql/` y registrar sus resultados reales.
 
-## Validación pendiente
+## Validación realizada
 
-Las evidencias de conexión, las capturas de paneles y las pruebas de roles se incorporarán después de ejecutar el entorno en el VPS de Bryan. Este documento describe la configuración preparada.
+La instalación del 10 de diciembre de 2026 completó los cuatro servicios. MySQL contiene 25 tablas, 223 columnas, 72 triggers y los cinco escenarios de compra ejecutados. Se cargaron 5,000 productos sintéticos y 7,500 cuentas con sus perfiles. PostgreSQL contiene los 5,000 productos del lote y los registros iniciales.
+
+El [reporte de consultas](evidencias/verificacion_vps.txt) y el [resumen verificable](evidencias/resumen_vps.json) registran estos resultados. Los paneles se abren mediante `Abrir-Paneles.ps1` a través de SSH, en los puertos locales 28078 y 28079.

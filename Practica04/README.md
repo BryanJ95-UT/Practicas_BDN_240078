@@ -4,7 +4,7 @@
 
 > **Entrega** · Cinco escenarios de compra, resultados por pedido y consultas de auditoría.
 
-**En esta guía** · [Ejecución](#instalación-y-ejecución) · [Resultados](#resultados-esperados) · [Auditoría](#ruta-de-auditoría)
+**En esta guía** · [Ejecución](#instalación-y-ejecución) · [Resultados](#resultados-verificados) · [Auditoría](#ruta-de-auditoría)
 
 ---
 
@@ -21,19 +21,19 @@ La práctica usa el esquema MySQL `db_test` del VPS. Los casos se ejecutan desde
 
 Aplica primero las migraciones de la Práctica 03. Instala los procedimientos del caso con una cuenta administradora. Los scripts `*_run_case*.sql` ejecutan el flujo como `AppWeb` en una transacción. Los folios `bryan240078-01` identifican la primera ejecución de Bryan. Usa un folio nuevo para repetir cada caso.
 
-## Resultados esperados
+## Resultados verificados
 
-Pendiente de ejecución en el VPS. La tabla describe el resultado esperado de cada escenario; los identificadores se obtienen al ejecutar los procedimientos.
+Los cinco escenarios se ejecutaron en el VPS de Bryan el 10 de diciembre de 2026. La [salida real de las consultas](../Unidad01/evidencias/verificacion_vps.txt) documenta los pedidos, roles y auditoría.
 
 Ejecuta las [consultas de verificación](queries/verify_cases.sql) para revisar los pedidos y su trazabilidad.
 
-| Caso | Pedido | Resultado esperado |
+| Caso | Pedido | Resultado verificado |
 |---|---:|---|
-| 1. Compra con débito | Por generar | Cinco productos, transacción autorizada y entrega |
-| 2. Compra a seis cuotas y reposición | Por generar | Cinco cuotas autorizadas, una rechazada y reemplazo entregado |
-| 3. Cancelación parcial | Por generar | Reembolso de $2,807.80 y entrega del saldo del pedido |
-| 4. SPEI y recolección | Por generar | Intento de entrega fallido y recolección |
-| 5. Inventario insuficiente | Por generar | Pedido cancelado, cupón reactivado y sin cobro |
+| 1. Compra con débito | 1 | Cinco productos, transacción autorizada y entrega |
+| 2. Compra a seis cuotas y reposición | 2 | Cinco cuotas autorizadas, una rechazada y reemplazo entregado |
+| 3. Cancelación parcial | 3 | Reembolso de $707.00 y entrega del saldo del pedido |
+| 4. SPEI y recolección | 4 | Intento de entrega fallido y recolección |
+| 5. Inventario insuficiente | 5 | Pedido cancelado, cupón reactivado y sin cobro |
 
 [Consultas de comprobación](queries/verify_cases.sql) · [Diccionario MySQL](../Practica03/docs/diccionario.md)
 

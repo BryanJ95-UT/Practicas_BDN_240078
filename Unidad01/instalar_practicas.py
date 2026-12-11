@@ -113,7 +113,7 @@ def install():
     evidence+='\n'+'\n'.join(case_outputs)
     evidence+='\nPOSTGRESQL\n'+command(['docker','exec','bryan240078_postgres','sh','-c','exec psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c "SELECT version(); SELECT COUNT(*) AS productos FROM tb_products;"'])
     out=ROOT/'Unidad01/evidencias/verificacion_vps.txt'
-    out.write_text(safe(evidence),encoding='utf-8')
+    out.write_text('\n'.join(line.rstrip() for line in safe(evidence).splitlines()).rstrip()+'\n',encoding='utf-8')
     assert scalar("SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() AND TABLE_TYPE='BASE TABLE'")==25
     assert scalar("SELECT COUNT(*) FROM information_schema.TRIGGERS WHERE TRIGGER_SCHEMA=DATABASE()")==72
     assert scalar("SELECT COUNT(*) FROM tb_products WHERE sku LIKE 'B240078-%'")==5000

@@ -50,7 +50,7 @@ services:
       PMA_ARBITRARY: 0
       UPLOAD_LIMIT: 64M
     ports:
-      - "40078:80"
+      - "127.0.0.1:40078:80"
     depends_on:
       mysql:
         condition: service_healthy
@@ -63,10 +63,10 @@ services:
     environment:
       PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL:?define PGADMIN_DEFAULT_EMAIL in .env}
       PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD:?define PGADMIN_DEFAULT_PASSWORD in .env}
-      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_SERVER_MODE: "True"
       PGADMIN_REPLACE_SERVERS_ON_STARTUP: "True"
     ports:
-      - "40079:80"
+      - "127.0.0.1:40079:80"
     volumes:
       - pgadmin_data:/var/lib/pgadmin
       - ./pgadmin/servers.json:/pgadmin4/servers.json:ro

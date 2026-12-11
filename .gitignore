@@ -7,3 +7,5 @@ privado/
 *.sql.gz
 mysql/data/
 postgres/data/
+__pycache__/
+*.pyc

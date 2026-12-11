@@ -8,8 +8,9 @@ if (-not (Test-Path -LiteralPath $envPath)) {
     $template = [regex]::Replace($template, '(?m)^([A-Z_]+PASSWORD)=.*$', {
         param($match)
         $secretBytes = [byte[]]::new(24)
-        [System.Security.Cryptography.RandomNumberGenerator]::Fill($secretBytes)
-        $match.Groups[1].Value + '=' + [Convert]::ToHexString($secretBytes).ToLowerInvariant()
+        $randomGenerator = [System.Security.Cryptography.RandomNumberGenerator]::Create()
+        try { $randomGenerator.GetBytes($secretBytes) } finally { $randomGenerator.Dispose() }
+        $match.Groups[1].Value + '=' + [BitConverter]::ToString($secretBytes).Replace('-','').ToLowerInvariant()
     })
     [System.IO.File]::WriteAllText($envPath, $template, $utf8)
 }
