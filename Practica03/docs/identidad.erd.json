@@ -1,0 +1,136 @@
+{
+  "title": "Identidad",
+  "owner": "Bryan Javier Gonzalez Paredes",
+  "matricula": "240078",
+  "entities": [
+    {
+      "id": "tb_users",
+      "label": "tb_users",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "bigint unsigned",
+          "key": "pk"
+        },
+        {
+          "name": "email",
+          "type": "varchar(160)",
+          "key": "uk"
+        },
+        {
+          "name": "nickname",
+          "type": "varchar(100)",
+          "key": "uk"
+        },
+        {
+          "name": "password_hash",
+          "type": "varchar(255)"
+        },
+        {
+          "name": "rol",
+          "type": "varchar(32)"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp"
+        },
+        {
+          "name": "status",
+          "type": "bit(1)"
+        }
+      ]
+    },
+    {
+      "id": "tb_people",
+      "label": "tb_people",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "bigint unsigned",
+          "key": "pk"
+        },
+        {
+          "name": "user_id",
+          "type": "bigint unsigned",
+          "references": "tb_users.id",
+          "key": [
+            "uk",
+            "fk"
+          ]
+        },
+        {
+          "name": "given_names",
+          "type": "varchar(150)"
+        },
+        {
+          "name": "paternal_surname",
+          "type": "varchar(150)"
+        },
+        {
+          "name": "maternal_surname",
+          "type": "varchar(150)"
+        },
+        {
+          "name": "birth_date",
+          "type": "date"
+        },
+        {
+          "name": "gender_code",
+          "type": "varchar(16)"
+        },
+        {
+          "name": "country_code",
+          "type": "char(2)"
+        },
+        {
+          "name": "status",
+          "type": "bit(1)"
+        }
+      ]
+    },
+    {
+      "id": "tb_logs",
+      "label": "tb_logs",
+      "attributes": [
+        {
+          "name": "id",
+          "type": "bigint unsigned",
+          "key": "pk"
+        },
+        {
+          "name": "table_name",
+          "type": "varchar(64)"
+        },
+        {
+          "name": "operation",
+          "type": "enum('Create','Read','Update','Delete')"
+        },
+        {
+          "name": "db_user",
+          "type": "varchar(100)"
+        },
+        {
+          "name": "description",
+          "type": "text"
+        },
+        {
+          "name": "operation_date",
+          "type": "timestamp"
+        },
+        {
+          "name": "operation_status",
+          "type": "tinyint(1)"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_11",
+      "from": "tb_people",
+      "to": "tb_users",
+      "fromCardinality": "many",
+      "toCardinality": "one"
+    }
+  ]
+}

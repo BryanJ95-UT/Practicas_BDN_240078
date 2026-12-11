@@ -1,0 +1,68 @@
+name: Data Lab - Publicacion
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Practica03/docs/**'
+      - 'CongresoNEXT26/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data-lab-pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicacion.outputs.page_url }}
+    steps:
+      - name: Obtener el proyecto
+        uses: actions/checkout@v4
+      - name: Construir el directorio publico
+        run: |
+          mkdir -p _site/CongresoNEXT26
+          cp -a Practica03/docs/. _site/
+          cp -a CongresoNEXT26/. _site/CongresoNEXT26/
+          touch _site/.nojekyll
+      - name: Comprobar archivos y enlaces
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import unquote, urlsplit
+
+          root = Path('_site')
+          class Links(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  for name, value in attrs:
+                      if name not in ('href', 'src') or not value:
+                          continue
+                      url = urlsplit(value)
+                      if url.scheme or url.netloc or not url.path:
+                          continue
+                      target = self.base / unquote(url.path)
+                      if not target.exists():
+                          raise ValueError(f'{self.base}: no existe {value}')
+
+          for page in root.rglob('*.html'):
+              checker = Links()
+              checker.base = page.parent
+              checker.feed(page.read_text(encoding='utf-8'))
+          print('Portal verificado.')
+          PY
+      - name: Empaquetar el portal
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Publicar Data Lab
+        id: publicacion
+        uses: actions/deploy-pages@v4

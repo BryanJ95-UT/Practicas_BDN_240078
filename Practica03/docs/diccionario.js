@@ -1,0 +1,4 @@
+const search=document.querySelector('#schema-search');const sections=[...document.querySelectorAll('.schema-section')];
+search.addEventListener('input',()=>{const q=search.value.trim().toLocaleLowerCase('es');let n=0;for(const s of sections){s.hidden=!s.dataset.search.includes(q);if(!s.hidden){n++;if(q)s.open=true;}}document.querySelector('#schema-status').textContent=`${n} ${n===1?'tabla encontrada':'tablas encontradas'}`;});
+document.querySelector('#expand').addEventListener('click',()=>sections.filter(s=>!s.hidden).forEach(s=>s.open=true));document.querySelector('#collapse').addEventListener('click',()=>sections.forEach(s=>s.open=false));
+function reveal(){const s=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(s?.classList.contains('schema-section')){search.value='';sections.forEach(x=>x.hidden=false);s.open=true;s.scrollIntoView();}}window.addEventListener('hashchange',reveal);reveal();

@@ -1,0 +1,4 @@
+SET ROLE buyer;
+START TRANSACTION;
+CALL sp_practica04_case3('bryan240078-01');
+COMMIT;

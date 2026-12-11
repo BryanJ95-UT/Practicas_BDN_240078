@@ -1,0 +1,142 @@
+[
+  {
+    "day": 23,
+    "start": "09:00",
+    "title": "De las Palabras a la IA: PLN en Español",
+    "speaker": "Dr. Victor Giovanni Morales Trujillo",
+    "place": "Virtual"
+  },
+  {
+    "day": 23,
+    "start": "10:00",
+    "title": "Innovación digital con IA responsable e inclusiva",
+    "speaker": "Dra. Yenny Villuendas-Rey",
+    "place": "Virtual"
+  },
+  {
+    "day": 23,
+    "start": "11:00",
+    "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
+    "speaker": "Mtra. Erika Vilches González",
+    "place": "Virtual"
+  },
+  {
+    "day": 23,
+    "start": "13:00",
+    "title": "Hackeando Mentes: La ingeniería Social y su impacto en México",
+    "speaker": "MGTI Ricardo Luis Ignacio Sánchez",
+    "place": "Virtual"
+  },
+  {
+    "day": 23,
+    "start": "15:00",
+    "title": "IA en entornos de desarrollo reales",
+    "speaker": "I.S.C. Irving Jahir Ramírez Flores",
+    "place": "Virtual"
+  },
+  {
+    "day": 23,
+    "start": "16:00",
+    "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
+    "speaker": "Mtro. Alexander Agudelo Cardenas",
+    "place": "Virtual"
+  },
+  {
+    "day": 23,
+    "start": "17:00",
+    "title": "Análisis de datos para la toma de decisiones estratégicas",
+    "speaker": "Dra. Lesly Katherin Herrera Riveros",
+    "place": "Virtual"
+  },
+  {
+    "day": 25,
+    "start": "09:00",
+    "title": "Análisis de la marcha humana basado en IA y ambientes virtuales",
+    "speaker": "Dr. Juan Carlos González Islas",
+    "place": "Centro Cultural Xicotepec"
+  },
+  {
+    "day": 25,
+    "start": "09:50",
+    "title": "Estado Actual de la IA",
+    "speaker": "Dr. Felix Agustín Castro Espinoza",
+    "place": "Centro Cultural Xicotepec"
+  },
+  {
+    "day": 25,
+    "start": "10:40",
+    "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la IA",
+    "speaker": "Ing. Sergio Cruz Molina",
+    "place": "Centro Cultural Xicotepec"
+  },
+  {
+    "day": 25,
+    "start": "12:00",
+    "title": "Machine Learning: aplicaciones en la salud",
+    "speaker": "Dra. Abril Valeria Uriarte Arcia",
+    "place": "Centro Cultural Xicotepec"
+  },
+  {
+    "day": 25,
+    "start": "12:50",
+    "title": "La transición hacia el diagnóstico Médico Aumentado por IA",
+    "speaker": "Dr. Antonio Alarcón Paredes",
+    "place": "Centro Cultural Xicotepec"
+  },
+  {
+    "day": 25,
+    "start": "13:40",
+    "title": "Descifrando el sueño: El impacto de la IA en la Apnea Obstructiva",
+    "speaker": "Dr. Elías Jesús Ventura Molina",
+    "place": "Centro Cultural Xicotepec"
+  },
+  {
+    "day": 27,
+    "start": "09:00",
+    "title": "EL FRENÓN",
+    "speaker": "Duilio Jared Carrillo González",
+    "place": "Cancha techada UTXJ"
+  },
+  {
+    "day": 27,
+    "start": "10:30",
+    "title": "IA- ¿tú sabes?",
+    "speaker": "L.S.C.A. Raúl Eduardo Gonzalez Argote",
+    "place": "Cancha techada UTXJ"
+  },
+  {
+    "day": 27,
+    "start": "11:10",
+    "title": "Copilotos en el Aula: Código, Algoritmos y el Futuro de la Educación con IA",
+    "speaker": "Ing. Fernando Alberto Aguilar Cano",
+    "place": "Cancha techada UTXJ"
+  },
+  {
+    "day": 27,
+    "start": "12:45",
+    "title": "¿De qué escuela vienes?",
+    "speaker": "I.T.I.C. Rodolfo J. Cuevas Cabrera",
+    "place": "Cancha techada UTXJ"
+  },
+  {
+    "day": 27,
+    "start": "13:30",
+    "title": "Del Código al Dato: Construyendo la Tecnología del Futuro",
+    "speaker": "Ing. Uriel Arturo Leal Romero",
+    "place": "Cancha techada UTXJ"
+  },
+  {
+    "day": 27,
+    "start": "14:15",
+    "title": "Más Allá del Producto: Personas, Procesos e Innovación",
+    "speaker": "I.T.I.C. Edith Calva Pacheco",
+    "place": "Cancha techada UTXJ"
+  },
+  {
+    "day": 27,
+    "start": "15:00",
+    "title": "Ecosistemas Digitales",
+    "speaker": "M.B.A. Perla Salcedo Sánchez",
+    "place": "Cancha techada UTXJ"
+  }
+]

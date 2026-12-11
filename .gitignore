@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+privado/
+*.log
+*.dump
+*.sql.gz
+mysql/data/
+postgres/data/

@@ -1,0 +1,1 @@
+document.querySelector('#entity-search').addEventListener('input',event=>{const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.entity-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
